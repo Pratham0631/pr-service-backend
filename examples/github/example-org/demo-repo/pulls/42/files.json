@@ -1,0 +1,86 @@
+[
+  {
+    "filename": "src/payments.ts",
+    "status": "added",
+    "additions": 8,
+    "deletions": 0,
+    "patch": "@@ -0,0 +1,8 @@\n+import { db } from './db';\n+const apiKey = \"SUPERSECRETVALUE999\";\n+export async function charge(req: { body: { email?: string; amount?: number } }) {\n+  const email = req.body.email;\n+  const amount = req.body.amount;\n+  db.query(\"SELECT * FROM users WHERE email = '\" + email + \"'\");\n+  return fetch(\"https://payments.example/charge\", { headers: { Authorization: apiKey } });\n+}\n"
+  },
+  {
+    "filename": "src/auth.ts",
+    "status": "added",
+    "additions": 8,
+    "deletions": 0,
+    "patch": "@@ -0,0 +1,8 @@\n+const token = \"ghp_abcdefghijklmnopqrstuvwxyz0123456789\";\n+const key = \"-----BEGIN OPENSSH PRIVATE KEY-----\";\n+export function signIn(input: string) {\n+  if (input = \"admin\") {\n+    return token;\n+  }\n+  return eval(input);\n+}\n"
+  },
+  {
+    "filename": "src/handler.ts",
+    "status": "added",
+    "additions": 7,
+    "deletions": 0,
+    "patch": "@@ -0,0 +1,7 @@\n+export function readConfig(raw: string) {\n+  try {\n+    return JSON.parse(raw);\n+  } catch (err) {\n+  }\n+  return { rejectUnauthorized: false };\n+}\n"
+  },
+  {
+    "filename": "src/legacy.js",
+    "status": "added",
+    "additions": 7,
+    "deletions": 0,
+    "patch": "@@ -0,0 +1,7 @@\n+function render(name) {\n+  element.innerHTML = name;\n+  console.log(name);\n+  debugger;\n+  if (name == \"admin\") return name;\n+  return parseInt(name);\n+}\n"
+  },
+  {
+    "filename": "src/random.ts",
+    "status": "added",
+    "additions": 1,
+    "deletions": 0,
+    "patch": "@@ -0,0 +1,1 @@\n+export const sessionToken = () => Math.random().toString(16);\n"
+  },
+  {
+    "filename": "config/settings.py",
+    "status": "added",
+    "additions": 3,
+    "deletions": 0,
+    "patch": "@@ -0,0 +1,3 @@\n+import subprocess\n+password = \"py-SUPERSECRETVALUE999\"\n+subprocess.run(user_input, shell=True)\n"
+  },
+  {
+    "filename": "src/safe.ts",
+    "status": "added",
+    "additions": 6,
+    "deletions": 0,
+    "patch": "@@ -0,0 +1,6 @@\n+export function parseName(input: { name?: string }) {\n+  if (!input.name) {\n+    throw new Error(\"name required\");\n+  }\n+  return input.name;\n+}\n"
+  },
+  {
+    "filename": "src/safe.test.ts",
+    "status": "added",
+    "additions": 4,
+    "deletions": 0,
+    "patch": "@@ -0,0 +1,4 @@\n+import { parseName } from './safe';\n+test('parses', () => {\n+  expect(parseName({ name: 'ada' })).toBe('ada');\n+});\n"
+  },
+  {
+    "filename": "tests/billing.test.ts",
+    "status": "added",
+    "additions": 5,
+    "deletions": 0,
+    "patch": "@@ -0,0 +1,5 @@\n+describe('billing', () => {\n+  it.skip('charges the card', () => {\n+    expect(true).toBe(true);\n+  });\n+});\n"
+  },
+  {
+    "filename": "tests/empty.test.ts",
+    "status": "added",
+    "additions": 3,
+    "deletions": 0,
+    "patch": "@@ -0,0 +1,3 @@\n+test('compiles', () => {\n+  setup();\n+});\n"
+  },
+  {
+    "filename": "src/huge.ts",
+    "status": "modified",
+    "additions": 4000,
+    "deletions": 0,
+    "patch": null
+  },
+  {
+    "filename": "assets/logo.png",
+    "status": "added",
+    "additions": 0,
+    "deletions": 0,
+    "patch": null
+  }
+]

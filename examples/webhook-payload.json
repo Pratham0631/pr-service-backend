@@ -1,0 +1,19 @@
+{
+  "action": "opened",
+  "pull_request": {
+    "number": 42,
+    "head": {
+      "sha": "abc123def4567890abc123def4567890abc123de"
+    },
+    "base": {
+      "ref": "main"
+    }
+  },
+  "repository": {
+    "name": "demo-repo",
+    "full_name": "example-org/demo-repo",
+    "owner": {
+      "login": "example-org"
+    }
+  }
+}

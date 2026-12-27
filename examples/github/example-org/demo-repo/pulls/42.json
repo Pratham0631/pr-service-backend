@@ -1,0 +1,11 @@
+{
+  "number": 42,
+  "title": "Add billing shortcut",
+  "html_url": "https://github.com/example-org/demo-repo/pull/42",
+  "head": {
+    "sha": "abc123def4567890abc123def4567890abc123de"
+  },
+  "base": {
+    "ref": "main"
+  }
+}
